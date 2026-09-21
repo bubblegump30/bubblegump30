@@ -123,16 +123,17 @@ I'm **Kyle Austin Hillier**, also known as **bubblegump30** — a software devel
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bubblegump30&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c084fc&icon_color=a855f7&text_color=e5e7eb&ring_color=7e22ce" alt="Kyle's GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bubblegump30&theme=midnight_purple" alt="Kyle's GitHub statistics" />
 <img width="49%" src="https://streak-stats.demolab.com/?user=bubblegump30&hide_border=true&background=0D1117&ring=A855F7&fire=C084FC&currStreakLabel=C084FC&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" alt="Kyle's GitHub streak" />
 
 <br />
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bubblegump30&layout=compact&hide_border=true&bg_color=0d1117&title_color=c084fc&text_color=e5e7eb" alt="Most-used languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bubblegump30&theme=midnight_purple" alt="Top languages by repository" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bubblegump30&theme=midnight_purple" alt="Top languages by commits" />
 
 <br />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bubblegump30&bg_color=0d1117&color=c084fc&line=8b5cf6&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bubblegump30&theme=midnight_purple" alt="GitHub contribution activity" />
 
 </div>
 

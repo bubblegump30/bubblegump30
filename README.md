@@ -11,7 +11,7 @@
 <a href="https://github.com/bubblegump30?tab=followers">
   <img src="https://img.shields.io/github/followers/bubblegump30?style=for-the-badge&logo=github&label=Followers&color=7e22ce&labelColor=0d1117" alt="GitHub followers" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=bubblegump30&style=for-the-badge&color=7e22ce&label=Profile+Views&labelColor=0d1117" alt="Profile views" />
+<img src="https://purple-dragon-profile-counter.kyleaustinhillier41.workers.dev/badge.svg" alt="Profile views" />
 
 </div>
 

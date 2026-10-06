@@ -159,11 +159,16 @@ Build useful tools → refine the experience → test carefully → release with
 <a href="https://github.com/bubblegump30">
   <img src="https://img.shields.io/badge/GitHub-bubblegump30-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
 </a>
+<a href="https://discord.gg/NucWUTJrwr">
+  <img src="https://img.shields.io/badge/Discord-Join_Our_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Purple Dragon Discord server" />
+</a>
 <a href="https://github.com/sponsors/bubblegump30">
   <img src="https://img.shields.io/badge/Sponsor-My_Projects-7e22ce?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor my projects" />
 </a>
 
 <br /><br />
+
+Join the [Purple Dragon Discord community](https://discord.gg/NucWUTJrwr) for project announcements, updates, and discussion.
 
 If one of my projects helps you, consider leaving a ⭐ on its repository—it makes a real difference.
 
